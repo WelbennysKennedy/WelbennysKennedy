@@ -1,95 +1,43 @@
-# Welbennys Kennedy
+# Welbennys Kenedy
 
-**`Full Stack Developer`**
+**Backend Developer | Python, FastAPI & PostgreSQL | Lisbon, Portugal**
 
----
+## About Me
 
-## 👨‍💻 About Me
+Backend Developer based in Lisbon, Portugal, legally authorized to work in Portugal.
 
-💼 Professional with experience in **Telecommunications**, currently transitioning into **Software Development**.  
-🎓 Studying **Software Engineering (Distance Learning - Brazil)**, passionate about solving problems through code.  
-🌍 Brazilian living in **Portugal**, 28 years old, focused on practical projects with real-world impact.
+Founder of Relvia, an AI SaaS that connects WhatsApp with LLMs like Gemini, GPT and Claude, with CRM, payments, calendar and PostgreSQL.
 
-📌 Current focus: **Python**, **Selenium**, **Django**, **HTML**, **CSS**, **JavaScript**, and **React**  
-🚀 Goal: Work as a **Full Stack Developer**, focusing on **automation and smart web solutions**.
+Currently focused on Python, FastAPI, REST APIs, PostgreSQL and Docker. Open to Junior Backend Python roles in Lisbon, hybrid or remote in Portugal and Europe.
 
-> _"Today's practice is tomorrow's success."_ 💬
+> Building real products, not just tutorials.
 
----
+## Connect with Me
 
-## 🌐 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/welbennys-kenedy) | [Portfolio](https://wekdev.com) | [Instagram](https://www.instagram.com/welbennys_kennedy)
 
-<p align="left">
-    <a href="https://www.linkedin.com/in/welbennys-kenedy-a44a21208/" target="_blank">
-        <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="https://www.instagram.com/seu-usuario-instagram/" target="_blank">
-        <img alt="Instagram" title="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-    </a>
-    <a href="mailto:welbeneskenedy@gmail.com" target="_blank">
-        <img alt="Email" title="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-    <a href="https://welbennyskennedy.github.io/portifolio-responsivo/" target="_blank">
-        <img alt="Portfolio" title="View Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=github&logoColor=white"/>
-    </a>
-</p>
+## Technologies & Tools
 
----
+Python, FastAPI, Flask, Django, PostgreSQL, SQLite, Docker, TypeScript, JavaScript, React, Node.js, SQLModel, Pydantic, Prisma, Git
 
-## 🚀 Technologies & Tools
+## Featured Projects
 
-<img align="left" alt="Python" title="Python" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img align="left" alt="Selenium" title="Selenium" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg"/>
-<img align="left" alt="Django" title="Django" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-<img align="left" alt="HTML" title="HTML" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-<img align="left" alt="CSS" title="CSS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-<img align="left" alt="React" title="React" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
+### Relvia AI
+AI SaaS for WhatsApp, with CRM, payments, calendar, webhooks and PostgreSQL with Row Level Security. Built with Python, FastAPI and React.
 
-<img align="left" alt="NodeJS" title="NodeJS" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-<img align="left" alt="Express" title="Express" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"/>
-<img align="left" alt="Prisma" title="Prisma" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg"/>
-<img align="left" alt="SQL" title="SQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-<img align="left" alt="Docker" title="Docker" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"/>
+### Books API
+REST API to manage a book catalog, built with Python, FastAPI and SQLModel. Full CRUD, pagination, UUID lookup and CSV import.
+https://github.com/WelbennysKennedy/Books-API
 
-<br/>
-<br/>
+### Sistema Bancario API
+Python API for banking operations, with FastAPI and clean architecture.
 
----
+## Professional Experience
 
-## 🔧 Key Skills
+**Full Stack Developer, Digital Labirinto, Brazil, Remote, Mar 2025 to Present**
+**Founder and Developer, Relvia IA ZAP, Lisbon, 2023 to Present**
+**Telecommunications Technical Lead, Digi Portugal, Setubal, Nov 2024 to Present**
 
-✅ Python Automation – bots, repetitive tasks, API interactions, and web scraping  
-✅ Selenium – browser automation and testing with no human interaction  
-✅ Django – building robust backend web applications with Python  
-✅ Data Analysis – using Pandas, NumPy, and Matplotlib for data processing and visualization  
-✅ HTML & CSS – responsive and well-structured web page creation  
-✅ JavaScript – interactivity and front-end logic for web applications  
-✅ React.js – modern, reusable, and high-performance UI components
+## GitHub Stats
 
----
-
-## 📈 GitHub Stats
-
-<p>
-  <img alt="Welbennys Kennedy GitHub Stats" height="200" src="https://github-readme-stats.vercel.app/api?username=WelbennysKennedy&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en" />
-</p>
-
----
-
-## 📡 Professional Experience
-
-🔧 **Technical Role in Telecommunications**  
-➡️ Experience with fiber optic networks, equipment configuration, technical support, and maintenance.  
-🎯 Transferable skills: logical thinking, problem-solving, and technical documentation.
-
----
-
-## 🧠 Continuous Learning
-
-📚 Building practical projects focused on automation, data intelligence, and web solutions.  
-📂 Check out my repositories to follow my journey as a developer!
-
----
-
-
+Check my repositories to follow my journey as a Backend Developer in Portugal.
