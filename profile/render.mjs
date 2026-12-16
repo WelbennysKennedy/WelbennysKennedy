@@ -86,6 +86,8 @@ const DRAWN = {
   globe: stroke('M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M2 12h20M12 2c-6 6-6 14 0 20M12 2c6 6 6 14 0 20'),
   linkedin: stroke('M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1M7.5 10.5V17M7.5 7v.2M11.5 17v-6.5M11.5 13.5c0-4 5-4 5 0V17'),
   sqlmodel: stroke('M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0'),
+  rag: stroke('M13 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h8l5 5v2M13 3v5h5M8 12h4M8 16h3M17 13a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M19.6 19.1L22 21.5'),
+  gpt: stroke('M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1M8 10.5v.1M12 10.5v.1M16 10.5v.1'),
   fallback: stroke('M8 6l-6 6l6 6M16 6l6 6l-6 6'),
 };
 function luminance(hex) { const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; }
@@ -198,8 +200,9 @@ const stackRows = Math.ceil(cfg.stack.length / 8);
 await card('stack', 1280, 76 + stackRows * 152 + 12, `Stack: ${cfg.stack.map((s) => s.name).join(', ')}`, (t) => {
   const gap = 12, s = (1216 - gap * 7) / 8;
   return title(t, 'stack', `ls ~/stack | wc -l  ${cfg.stack.length}`) + cfg.stack.map((k, i) => {
-    const x = 32 + (i % 8) * (s + gap), y = 70 + Math.floor(i / 8) * 152;
-    return anim('flip', 0.1 + i * 0.13, rect(x, y, s, t.sq[0], ` stroke="${t.border}"`, 140, 12) + icon(k.icon, x + s / 2 - 27, y + 26, 54, t) + text(x + s / 2, y + 116, 17, t.text, k.name, { anchor: 'middle' }));
+    const row = Math.floor(i / 8), inRow = Math.min(8, cfg.stack.length - row * 8); // a short last row is centered
+    const x = 32 + ((8 - inRow) / 2 + (i % 8)) * (s + gap), y = 70 + Math.floor(i / 8) * 152;
+    return anim('flip', 0.1 + i * 0.1, rect(x, y, s, t.sq[0], ` stroke="${t.border}"`, 140, 12) + icon(k.icon, x + s / 2 - 27, y + 26, 54, t) + text(x + s / 2, y + 116, 17, t.text, k.name, { anchor: 'middle' }));
   }).join('');
 });
 

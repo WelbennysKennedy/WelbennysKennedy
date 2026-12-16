@@ -29,7 +29,13 @@
     { "name": "SQLModel", "icon": "sqlmodel" },
     { "name": "Pydantic", "icon": "pydantic" },
     { "name": "Prisma", "icon": "prisma" },
-    { "name": "Streamlit", "icon": "streamlit" }
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "GPT", "icon": "gpt" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "RAG", "icon": "rag" },
+    { "name": "MCP", "icon": "modelcontextprotocol" }
   ],
   "projects": [
     {
