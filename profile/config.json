@@ -6,12 +6,12 @@
   "location": "Lisbon, Portugal",
   "avatar": "avatar.png",
   "about": [
-    { "message": "building Relvia, an AI SaaS that connects WhatsApp with LLMs", "date": "now" },
     { "message": "open to Junior Backend Python roles: Lisbon, hybrid or remote", "date": "now" },
+    { "message": "based in Lisbon, authorized to work in Portugal", "date": "now" },
     { "message": "shipped a local RAG assistant for HR policies", "date": "Dec 2026" },
+    { "message": "built Relvia, a personal AI assistant project", "date": "Nov 2026" },
     { "message": "full stack developer at Digital Labirinto, remote", "date": "Mar 2025" },
-    { "message": "telecommunications technical lead at Digi Portugal", "date": "Nov 2024" },
-    { "message": "init: founded Relvia in Lisbon, authorized to work in Portugal", "date": "2023" }
+    { "message": "telecommunications technical lead at Digi Portugal", "date": "Nov 2024" }
   ],
   "stack": [
     { "name": "Python", "icon": "python" },

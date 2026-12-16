@@ -3,7 +3,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Welbennys Kenedy. Backend Developer | Python, FastAPI &amp; PostgreSQL. Lisbon, Portugal."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: building Relvia, an AI SaaS that connects WhatsApp with LLMs (now); open to Junior Backend Python roles: Lisbon, hybrid or remote (now); shipped a local RAG assistant for HR policies (Dec 2026); full stack developer at Digital Labirinto, remote (Mar 2025); telecommunications technical lead at Digi Portugal (Nov 2024); init: founded Relvia in Lisbon, authorized to work in Portugal (2023)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: open to Junior Backend Python roles: Lisbon, hybrid or remote (now); based in Lisbon, authorized to work in Portugal (now); shipped a local RAG assistant for HR policies (Dec 2026); built Relvia, a personal AI assistant project (Nov 2026); full stack developer at Digital Labirinto, remote (Mar 2025); telecommunications technical lead at Digi Portugal (Nov 2024)"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, FastAPI, Flask, Django, PostgreSQL, SQLite, Docker, Git, TypeScript, JavaScript, React, Node.js, SQLModel, Pydantic, Prisma, Streamlit, Claude, GPT, Gemini, LangChain, RAG, MCP"></picture>
 
