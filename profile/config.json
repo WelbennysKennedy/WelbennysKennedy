@@ -1,0 +1,70 @@
+{
+  "username": "WelbennysKennedy",
+  "name": "WELBENNYS",
+  "fullName": "Welbennys Kenedy",
+  "role": "Backend Developer | Python, FastAPI & PostgreSQL",
+  "location": "Lisbon, Portugal",
+  "avatar": "avatar.png",
+  "about": [
+    { "message": "building Relvia, an AI SaaS that connects WhatsApp with LLMs", "date": "now" },
+    { "message": "open to Junior Backend Python roles: Lisbon, hybrid or remote", "date": "now" },
+    { "message": "shipped a local RAG assistant for HR policies", "date": "Dec 2026" },
+    { "message": "full stack developer at Digital Labirinto, remote", "date": "Mar 2025" },
+    { "message": "telecommunications technical lead at Digi Portugal", "date": "Nov 2024" },
+    { "message": "init: founded Relvia in Lisbon, authorized to work in Portugal", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "Django", "icon": "django" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "SQLModel", "icon": "sqlmodel" },
+    { "name": "Pydantic", "icon": "pydantic" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Streamlit", "icon": "streamlit" }
+  ],
+  "projects": [
+    {
+      "name": "Relvia-AI",
+      "url": "https://github.com/WelbennysKennedy/Relvia-AI",
+      "description": "Personal AI assistant dashboard with a 3D disc of notes and editable skills.",
+      "language": "JavaScript",
+      "tags": ["Three.js", "GSAP", "AI"]
+    },
+    {
+      "name": "RAG-System-Human-Resources",
+      "url": "https://github.com/WelbennysKennedy/RAG-System-Human-Resources",
+      "description": "Answers HR policy questions from a PDF, running 100% on your own computer.",
+      "language": "Python",
+      "tags": ["Ollama", "FAISS", "Streamlit"]
+    },
+    {
+      "name": "Books-API",
+      "url": "https://github.com/WelbennysKennedy/Books-API",
+      "description": "REST API for a book catalog with full CRUD, pagination and CSV import.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLModel", "SQLite"]
+    },
+    {
+      "name": "sistema-bancario-api",
+      "url": "https://github.com/WelbennysKennedy/sistema-bancario-api",
+      "description": "API for banking operations, organized in a clean, layered architecture.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "pytest"]
+    }
+  ],
+  "links": [
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/welbennys-kenedy" },
+    { "name": "Portfolio", "icon": "globe", "url": "https://wekdev.com" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/WelbennysKennedy" },
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/welbennys_kennedy" }
+  ]
+}
